@@ -1,0 +1,16 @@
+Welcome to the stream-file wiki!
+
+Todo
+
+Empty.split method
+Use a special end marker?
+Use native promise
+Touched timestamp and gc 
+Remove replace method
+Clean up insert
+Fix up the using code
+Keep a cursor of the current write position so don't have to keep searching it
+Enforce adjacency invariant
+Enforce empty continguousness invariant
+Maybe replace the foreach stuff with iterables 
+Rewrite the ugly dowritebytes in cachepool
