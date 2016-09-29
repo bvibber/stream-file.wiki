@@ -16,5 +16,8 @@ Todo
 * Keep a cursor of the current write position so don't have to keep searching it
 * Enforce adjacency invariant
 * Enforce empty continguousness invariant
-Maybe replace the foreach stuff with iterables 
-Rewrite the ugly dowritebytes in cachepool
+* Maybe replace the foreach stuff with iterables 
+* Rewrite the ugly dowritebytes in cachepool
+* encapsulate the buffer types in th pool, expose only read and write methods on pool
+* accept both buffers and strings for write
+* read returns buffer
