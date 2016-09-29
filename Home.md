@@ -6,6 +6,7 @@ Empty.split method
 Use a special cursor item which gets split into new writes. Seek removes, searches, reinserts.
 Replace write and read terminology
 Keep track of read and write heads
+Read should happen and looop from the item
 Use native promise
 Touched timestamp and gc 
 Remove replace method
