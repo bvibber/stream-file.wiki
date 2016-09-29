@@ -7,7 +7,7 @@ Todo
 * Replace write and read terminology
 * Keep track of read and write heads
 * Read should happen and looop from the item
-* Use iterator: for(let item of this.cursor.while((i) => (i.end <= end)))) {...}
+* Use iterators: for(let item of this.readCursor) { if(item.start >= end) break; ... }
 * Use native promise
 * Touched timestamp and gc 
 * Remove replace method
