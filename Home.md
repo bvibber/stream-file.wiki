@@ -21,3 +21,4 @@ Todo
 * encapsulate the buffer types in th pool, expose only read and write methods on pool
 * accept both buffers and strings for write
 * read returns buffer
+* don't really need double linked list, just optimize a tail and cursors. Go single link on items.
