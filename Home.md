@@ -3,7 +3,9 @@ Welcome to the stream-file wiki!
 Todo
 
 Empty.split method
-Use a special end marker?
+Use a special cursor item which gets split into new writes. Seek removes, searches, reinserts.
+Replace write and read terminology
+Keep track of read and write heads
 Use native promise
 Touched timestamp and gc 
 Remove replace method
