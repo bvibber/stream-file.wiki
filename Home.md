@@ -2,6 +2,7 @@ Welcome to the stream-file wiki!
 
 Todo
 
+* tinyevents off looks buggy
 * Use a special cursor item which gets split into new writes. Seek removes, searches, reinsert
 * Touched timestamp and gc
 * Fix up the using code
